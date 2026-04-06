@@ -9,7 +9,7 @@
 
 A console-based **ATM Simulation System** written in C++ that puts the experience in the hands of the **client**. Authenticate with your account number and PIN, then perform real banking operations — quick withdraw, normal withdraw, deposit, and balance check — all persisted to a shared `Clients.txt` file.
 
-> 🔗 **Related — Bank Management System v3 (Admin Side):** [Bank-Client-Management-v3](https://github.com/YourUsername/Bank-Client-Management-v3)
+> 🔗 **Related — Bank Management System v3 (Admin Side):** [Bank-Client-Management-v3](https://github.com/bashichda/-Bank-Client-Management-System-C-Console-App)
 
 ---
 
